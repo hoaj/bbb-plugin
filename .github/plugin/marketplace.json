@@ -1,0 +1,16 @@
+{
+  "name": "bbb",
+  "owner": {
+    "name": "hoaj"
+  },
+  "metadata": {
+    "description": "Search Better Business Bureau (BBB) businesses in the US and Canada by keyword and place: rating, accreditation, categories, phones and address."
+  },
+  "plugins": [
+    {
+      "name": "bbb",
+      "source": "./",
+      "description": "Search Better Business Bureau (BBB) businesses in the US and Canada by keyword and place: rating, accreditation, categories, phones and address."
+    }
+  ]
+}

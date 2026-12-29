@@ -1,0 +1,22 @@
+{
+  "task": "business-search",
+  "startPath": "/api/search",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /api/search",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": "www.bbb.org",
+      "path": "/api/search",
+      "file": "GET-api-search.shape.json",
+      "pages": [
+        "/api/search"
+      ],
+      "seen": 7,
+      "aborted": 0
+    }
+  ]
+}

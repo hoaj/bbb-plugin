@@ -1,0 +1,18 @@
+{
+  "name": "bbb",
+  "description": "Search Better Business Bureau (BBB) businesses in the US and Canada by keyword and place: rating, accreditation, categories, phones and address.",
+  "version": "0.1.0",
+  "author": {
+    "name": "hoaj"
+  },
+  "homepage": "https://github.com/hoaj/bbb-plugin",
+  "repository": "https://github.com/hoaj/bbb-plugin",
+  "keywords": [
+    "bbb"
+  ],
+  "skills": [
+    "./skills/bbb",
+    "./skills/bbb-deploy",
+    "./skills/bbb-feedback"
+  ]
+}

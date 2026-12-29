@@ -1,0 +1,1178 @@
+{
+  "operation": "GET /api/search",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "www.bbb.org",
+  "method": "GET",
+  "path": "/api/search",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "find_text": {
+          "type": "string"
+        },
+        "find_loc": {
+          "type": "string"
+        },
+        "page": {
+          "type": "string"
+        },
+        "sort": {
+          "type": "string"
+        },
+        "filter_accredited": {
+          "type": "string"
+        },
+        "filter_ratings": {
+          "type": "string"
+        },
+        "filter_distance": {
+          "type": "string"
+        },
+        "filter_category": {
+          "type": "string"
+        },
+        "filter_state": {
+          "type": "string"
+        },
+        "filter_raq": {
+          "type": "string"
+        },
+        "filter_sa": {
+          "type": "string"
+        }
+      },
+      "optional": [
+        "filter_accredited",
+        "filter_category",
+        "filter_distance",
+        "filter_raq",
+        "filter_ratings",
+        "filter_sa",
+        "filter_state",
+        "find_loc",
+        "sort"
+      ]
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "alt-svc": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-encoding": null,
+        "content-security-policy": null,
+        "content-type": "application/json",
+        "cross-origin-resource-policy": null,
+        "date": null,
+        "permissions-policy": null,
+        "priority": null,
+        "referrer-policy": null,
+        "server": null,
+        "server-timing": null,
+        "speculation-rules": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "__cf_bm",
+        "iabbb_cookies_policy",
+        "iabbb_cookies_preferences_set",
+        "iabbb_find_location",
+        "iabbb_nl_search_bucket",
+        "iabbb_nl_search_side",
+        "iabbb_session_id"
+      ],
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "page": {
+              "type": "number"
+            },
+            "pageSize": {
+              "type": "number"
+            },
+            "totalPages": {
+              "type": "number"
+            },
+            "sortTypes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "label": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "type": "string"
+                  },
+                  "isActive": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            },
+            "results": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "businessName": {
+                    "type": "string"
+                  },
+                  "address": {
+                    "type": "string"
+                  },
+                  "city": {
+                    "type": "string"
+                  },
+                  "state": {
+                    "type": "string"
+                  },
+                  "postalcode": {
+                    "type": "string"
+                  },
+                  "tobText": {
+                    "type": "string"
+                  },
+                  "rating": {
+                    "type": "string"
+                  },
+                  "bbbMember": {
+                    "type": "boolean"
+                  },
+                  "charitySeal": {
+                    "type": "boolean"
+                  },
+                  "isCharity": {
+                    "type": "number"
+                  },
+                  "accreditedCharity": {
+                    "type": "boolean"
+                  },
+                  "reportUrl": {
+                    "type": "string"
+                  },
+                  "phone": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "businessId": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "ratingScore": {
+                    "type": "number"
+                  },
+                  "score": {
+                    "type": "null"
+                  },
+                  "logoUri": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "tobId": {
+                    "type": "string"
+                  },
+                  "bbbId": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "bbbName": {
+                    "type": "string"
+                  },
+                  "distance": {
+                    "type": "null"
+                  },
+                  "requestAQuoteUrl": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "requestAQuoteUrlId": {
+                    "type": "number"
+                  },
+                  "localReportUrl": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "string"
+                      }
+                    ]
+                  },
+                  "leaveReviewUrl": {
+                    "type": "string"
+                  },
+                  "raqEnabled": {
+                    "type": "boolean"
+                  },
+                  "outOfBusinessStatus": {
+                    "type": "null"
+                  },
+                  "categories": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "serviceAreaDescription": {
+                    "type": "null"
+                  },
+                  "hasServiceArea": {
+                    "type": "boolean"
+                  },
+                  "serviceArea": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "string"
+                      }
+                    ]
+                  },
+                  "serviceAreasSummary": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "businessLoginUrl": {
+                    "type": "string"
+                  },
+                  "accreditationStatus": {
+                    "type": "null"
+                  }
+                }
+              }
+            },
+            "totalResults": {
+              "type": "number"
+            },
+            "naturalLanguageClosest": {
+              "type": "null"
+            },
+            "spellingSuggestion": {
+              "type": "null"
+            },
+            "searchQueryId": {
+              "type": "string"
+            },
+            "searchQueryText": {
+              "type": "string"
+            },
+            "searchQueryLocationText": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "filters": {
+              "type": "object",
+              "fields": {
+                "allIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "byId": {
+                  "type": "object",
+                  "fields": {
+                    "filter_category": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "filterOptions": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "value": {
+                                "type": "string"
+                              },
+                              "label": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "filter_state": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "filterOptions": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "value": {
+                                "type": "string"
+                              },
+                              "label": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "location": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "object",
+                  "fields": {
+                    "locationType": {
+                      "type": "number"
+                    },
+                    "countryCode": {
+                      "type": "number"
+                    },
+                    "bbbInfo": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "string",
+                          "format": "numeric"
+                        },
+                        "bbbId": {
+                          "type": "string",
+                          "format": "numeric"
+                        },
+                        "bbbName": {
+                          "type": "string"
+                        },
+                        "primaryLanguage": {
+                          "type": "string"
+                        },
+                        "primaryCountry": {
+                          "type": "string"
+                        },
+                        "locations": {
+                          "type": "object",
+                          "fields": {
+                            "allIds": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            },
+                            "byId": {
+                              "type": "record",
+                              "values": {
+                                "type": "object",
+                                "fields": {
+                                  "id": {
+                                    "type": "string"
+                                  },
+                                  "address": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "string"
+                                      },
+                                      "locationName": {
+                                        "type": "string"
+                                      },
+                                      "locationUrl": {
+                                        "type": "string"
+                                      },
+                                      "addressLine1": {
+                                        "type": "string"
+                                      },
+                                      "addressLine2": {
+                                        "type": "union",
+                                        "anyOf": [
+                                          {
+                                            "type": "null"
+                                          },
+                                          {
+                                            "type": "string"
+                                          }
+                                        ]
+                                      },
+                                      "city": {
+                                        "type": "string"
+                                      },
+                                      "stateProvince": {
+                                        "type": "string"
+                                      },
+                                      "postalCode": {
+                                        "type": "string"
+                                      },
+                                      "country": {
+                                        "type": "number"
+                                      },
+                                      "latitude": {
+                                        "type": "number"
+                                      },
+                                      "longitude": {
+                                        "type": "number"
+                                      },
+                                      "county": {
+                                        "type": "union",
+                                        "anyOf": [
+                                          {
+                                            "type": "string"
+                                          },
+                                          {
+                                            "type": "null"
+                                          }
+                                        ]
+                                      },
+                                      "mapUrls": {
+                                        "type": "array",
+                                        "items": {
+                                          "type": "object",
+                                          "fields": {
+                                            "mapSize": {
+                                              "type": "object",
+                                              "fields": {
+                                                "height": {
+                                                  "type": "string",
+                                                  "format": "numeric"
+                                                },
+                                                "width": {
+                                                  "type": "string",
+                                                  "format": "numeric"
+                                                },
+                                                "media": {
+                                                  "type": "string"
+                                                }
+                                              }
+                                            },
+                                            "signedUrl": {
+                                              "type": "string"
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "mapImgAttrUrls": {
+                                        "type": "array",
+                                        "items": {
+                                          "type": "object",
+                                          "fields": {
+                                            "mapSize": {
+                                              "type": "object",
+                                              "fields": {
+                                                "height": {
+                                                  "type": "string",
+                                                  "format": "numeric"
+                                                },
+                                                "width": {
+                                                  "type": "string",
+                                                  "format": "numeric"
+                                                },
+                                                "media": {
+                                                  "type": "string"
+                                                }
+                                              }
+                                            },
+                                            "imgAttrSrc": {
+                                              "type": "string"
+                                            },
+                                            "imgAttrSrcSet": {
+                                              "type": "string"
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "formattedAddress": {
+                                    "type": "string"
+                                  },
+                                  "contact": {
+                                    "type": "object",
+                                    "fields": {
+                                      "email": {
+                                        "type": "string"
+                                      },
+                                      "phoneNumber": {
+                                        "type": "string"
+                                      },
+                                      "faxNumber": {
+                                        "type": "string"
+                                      },
+                                      "emailPr": {
+                                        "type": "null"
+                                      },
+                                      "phoneNumberPr": {
+                                        "type": "null"
+                                      },
+                                      "textNumber": {
+                                        "type": "null"
+                                      }
+                                    }
+                                  },
+                                  "jurisdiction": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "officeHours": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "phoneHours": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "excludeFromLocator": {
+                                    "type": "boolean"
+                                  },
+                                  "type": {
+                                    "type": "string"
+                                  }
+                                }
+                              }
+                            },
+                            "primary": {
+                              "type": "string"
+                            },
+                            "branches": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "additionalResources": {
+                          "type": "array"
+                        },
+                        "eventsPageLayout": {
+                          "type": "string"
+                        },
+                        "socialMedia": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "name": {
+                                "type": "string"
+                              },
+                              "url": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "urls": {
+                          "type": "object",
+                          "fields": {
+                            "bbbUrl": {
+                              "type": "string"
+                            },
+                            "branchesUrl": {
+                              "type": "string"
+                            },
+                            "bbbEventsUrl": {
+                              "type": "string"
+                            },
+                            "bbbSupportersUrl": {
+                              "type": "string"
+                            },
+                            "informationPageImageUrl": {
+                              "type": "string"
+                            },
+                            "employmentOpportunitiesUrl": {
+                              "type": "string"
+                            },
+                            "newsLetterSignupUrl": {
+                              "type": "string"
+                            },
+                            "businessLoginUrl": {
+                              "type": "string"
+                            },
+                            "annualReportsUrl": {
+                              "type": "string"
+                            }
+                          },
+                          "optional": [
+                            "annualReportsUrl",
+                            "employmentOpportunitiesUrl",
+                            "newsLetterSignupUrl"
+                          ]
+                        },
+                        "getListedRealTimeEmails": {
+                          "type": "string"
+                        },
+                        "isOpenToPublic": {
+                          "type": "boolean"
+                        }
+                      }
+                    },
+                    "threeLetterIsoCountryCode": {
+                      "type": "string"
+                    },
+                    "country": {
+                      "type": "string"
+                    },
+                    "cultureInfoName": {
+                      "type": "string"
+                    },
+                    "popularCategories": {
+                      "type": "object",
+                      "fields": {
+                        "list": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "title": {
+                                "type": "string"
+                              },
+                              "url": {
+                                "type": "string"
+                              },
+                              "entityType": {
+                                "type": "string"
+                              },
+                              "entityId": {
+                                "type": "string"
+                              },
+                              "id": {
+                                "type": "null"
+                              }
+                            }
+                          }
+                        },
+                        "url": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "locationString": {
+                      "type": "null"
+                    },
+                    "id": {
+                      "type": "string"
+                    },
+                    "city": {
+                      "type": "string"
+                    },
+                    "state": {
+                      "type": "string"
+                    },
+                    "stateFull": {
+                      "type": "string"
+                    },
+                    "postalCode": {
+                      "type": "string"
+                    },
+                    "postalCodes": {
+                      "type": "array"
+                    },
+                    "counties": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "latLng": {
+                      "type": "string"
+                    },
+                    "displayText": {
+                      "type": "string"
+                    },
+                    "businessCount": {
+                      "type": "number"
+                    },
+                    "bbbIds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "format": "numeric"
+                      }
+                    },
+                    "citySeo": {
+                      "type": "string"
+                    },
+                    "cities": {
+                      "type": "null"
+                    },
+                    "populationCount": {
+                      "type": "null"
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "errorMessage": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string"
+                }
+              ]
+            },
+            "relatedCategories": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "fields": {
+                      "title": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": "string"
+                      },
+                      "entityType": {
+                        "type": "null"
+                      },
+                      "entityId": {
+                        "type": "null"
+                      },
+                      "id": {
+                        "type": "null"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "googleAdData": {
+              "type": "object",
+              "fields": {
+                "adParams": {
+                  "type": "object",
+                  "fields": {
+                    "cleanSearchText": {
+                      "type": "string"
+                    },
+                    "countyState": {
+                      "type": "union",
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "orgType": {
+                      "type": "string"
+                    },
+                    "culture": {
+                      "type": "string"
+                    },
+                    "state": {
+                      "type": "union",
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "cityState": {
+                      "type": "union",
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "country": {
+                      "type": "null"
+                    },
+                    "postalCode": {
+                      "type": "union",
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "channel": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "format": "numeric"
+                      }
+                    },
+                    "tobs": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "refUrl": {
+                      "type": "null"
+                    },
+                    "articleHeadline": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "adSlots": {
+                  "type": "object",
+                  "fields": {
+                    "googleAdSquareTile1": {
+                      "type": "object",
+                      "fields": {
+                        "path": {
+                          "type": "string"
+                        },
+                        "position": {
+                          "type": "number"
+                        },
+                        "type": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "googleAdSquareTile2": {
+                      "type": "object",
+                      "fields": {
+                        "path": {
+                          "type": "string"
+                        },
+                        "position": {
+                          "type": "number"
+                        },
+                        "type": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "googleAdHorizontalBar1": {
+                      "type": "object",
+                      "fields": {
+                        "path": {
+                          "type": "string"
+                        },
+                        "position": {
+                          "type": "number"
+                        },
+                        "type": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "googleELP1": {
+                      "type": "object",
+                      "fields": {
+                        "path": {
+                          "type": "string"
+                        },
+                        "position": {
+                          "type": "number"
+                        },
+                        "type": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "googleELP2": {
+                      "type": "object",
+                      "fields": {
+                        "path": {
+                          "type": "string"
+                        },
+                        "position": {
+                          "type": "number"
+                        },
+                        "type": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "googleELP3": {
+                      "type": "object",
+                      "fields": {
+                        "path": {
+                          "type": "string"
+                        },
+                        "position": {
+                          "type": "number"
+                        },
+                        "type": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "googleELP4": {
+                      "type": "object",
+                      "fields": {
+                        "path": {
+                          "type": "string"
+                        },
+                        "position": {
+                          "type": "number"
+                        },
+                        "type": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "googleELP5": {
+                      "type": "object",
+                      "fields": {
+                        "path": {
+                          "type": "string"
+                        },
+                        "position": {
+                          "type": "number"
+                        },
+                        "type": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "optional": [
+                    "googleAdHorizontalBar1",
+                    "googleELP1",
+                    "googleELP2",
+                    "googleELP3",
+                    "googleELP4",
+                    "googleELP5"
+                  ]
+                }
+              }
+            },
+            "mostPopularCategories": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "fields": {
+                      "title": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": "string"
+                      },
+                      "entityType": {
+                        "type": "null"
+                      },
+                      "entityId": {
+                        "type": "null"
+                      },
+                      "id": {
+                        "type": "null"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "heading": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "object",
+                  "fields": {
+                    "searchInputText": {
+                      "type": "string"
+                    },
+                    "searchLocationText": {
+                      "type": "union",
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "searchCountry": {
+                      "type": "union",
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "searchLocationIsState": {
+                      "type": "boolean"
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "raqFilterOptions": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "showRaqFilter": {
+              "type": "boolean"
+            },
+            "view": {
+              "type": "string"
+            },
+            "showServiceAreaFilter": {
+              "type": "boolean"
+            },
+            "showDocTypeFilter": {
+              "type": "boolean"
+            },
+            "naturalLanguageRelaxed": {
+              "type": "null"
+            },
+            "naturalLanguageUnused": {
+              "type": "null"
+            },
+            "naturalLanguagePlace": {
+              "type": "null"
+            },
+            "placeNotFound": {
+              "type": "union",
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "htmlInJson": [
+        {
+          "path": "results[].serviceArea",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seen": 7,
+  "aborted": 0
+}
