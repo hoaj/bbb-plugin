@@ -6,6 +6,13 @@ A plugin for coding agents (Claude Code, Cursor, Codex, GitHub Copilot CLI). Eac
 
 **Maintainer:** [@hoaj](https://github.com/hoaj). Generated with [site-cli-creator](https://github.com/hoaj/site-cli-creator).
 
+## No agent? Run it on Apify
+
+The same CLI runs as an Apify actor: [BBB Scraper](https://apify.com/hoaj.io/bbb-business-scraper).
+Give it trades or business names and cities, ZIP codes or states, or BBB search links, and download every business
+as JSON, CSV or Excel, on a schedule or through Apify's API, with no install. It splits large searches to get past
+BBB's 225 results. $2.00 per 1,000 businesses.
+
 ## What it does
 
 One CLI skill, `bbb`, with one command:

@@ -2,7 +2,7 @@
 name: bbb
 description: "Use when the user wants Better Business Bureau (BBB, bbb.org) businesses in the US or Canada by trade or name and a city, ZIP code or state: BBB rating, accreditation, categories, phones, address with coordinates, service areas and profile link, from BBB's search results."
 ---
-<!-- version: 0.1.0 -->
+<!-- version: 0.1.1 -->
 
 # bbb
 

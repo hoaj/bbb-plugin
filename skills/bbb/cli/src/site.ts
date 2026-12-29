@@ -6,7 +6,7 @@ export default defineSite({
   plugin: "bbb",
   skill: "bbb",
   repo: "hoaj/bbb-plugin",
-  version: "0.1.0",
+  version: "0.1.1",
   generatedWith: "0.37.0",
   origin: "https://www.bbb.org",
   graphqlPath: "/graphql",

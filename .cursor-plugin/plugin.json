@@ -1,7 +1,7 @@
 {
   "name": "bbb",
   "description": "Search Better Business Bureau (BBB) businesses in the US and Canada by keyword and place: rating, accreditation, categories, phones and address.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "hoaj"
   },
